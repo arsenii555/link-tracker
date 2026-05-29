@@ -4,6 +4,9 @@ server:
 spring:
   application:
     name: bot
+  messages:
+    basename: messages
+    encoding: UTF-8
 
 app:
   telegram:
