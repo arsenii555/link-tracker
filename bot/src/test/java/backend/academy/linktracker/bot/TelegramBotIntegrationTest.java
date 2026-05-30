@@ -40,7 +40,8 @@ import org.wiremock.spring.EnableWireMock;
 @Import(TestcontainersConfiguration.class)
 @ActiveProfiles("test")
 @EnableWireMock
-@Disabled("Incompatible with java-telegram-bot-api 9.3.0: library throws exception on 404 instead of returning error response")
+@Disabled(
+        "Incompatible with java-telegram-bot-api 9.3.0: library throws exception on 404 instead of returning error response")
 class TelegramBotIntegrationTest implements WithAssertions {
 
     @Autowired
