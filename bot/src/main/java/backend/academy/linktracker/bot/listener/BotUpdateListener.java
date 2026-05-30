@@ -53,9 +53,9 @@ public class BotUpdateListener implements UpdatesListener {
                     bot.execute(response);
                 }
             } catch (Exception e) {
-                log.error("event=update_processing_error update_id={} error={}", update.updateId(), e.getMessage(), e);
+                log.error("event=update_processing_error update_id={}", update.updateId(), e);
             }
         }
-        return UpdatesListener.CONFIRMED_UPDATES_ALL;
+        return CONFIRMED_UPDATES_ALL;
     }
 }
